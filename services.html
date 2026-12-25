@@ -1,80 +1,390 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore residential roofing services in Olathe, KS: Class 4 shingle replacements, standing-seam metal roofs, leak repairs, hail claim support and 21-point inspections.">
-<meta name="keywords" content="roofing services Olathe KS, Class 4 impact shingles Olathe, standing seam metal roofing Johnson County, hail damage roof claim help Olathe KS, roof leak repair Olathe">
-<meta name="theme-color" content="#FAF8F5">
-<title>Residential Roofing Services in Olathe, KS | Replacement, Repair &amp; Hail Claims — Silverlink</title>
-<link rel="canonical" href="https://silverlinkroofing.example/services.html">
-<link rel="stylesheet" href="css/style.css">
-<style>
-.service-intro{max-width:850px}.service-row{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:48px 0;border-bottom:1px solid var(--line)}.service-row:nth-child(even) .service-copy{order:2}.service-row .visual{aspect-ratio:4/3}.service-copy ul{padding-left:1.2rem;color:var(--muted)}.service-copy li{padding:.25rem 0}.comparison{background:var(--ink);color:var(--cream)}.comparison .eyebrow{color:#F2A17B}.comparison .muted{color:#D4CDC4}.comparison-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#51483f;border:1px solid #51483f;margin-top:34px}.comparison-card{background:rgba(255,255,255,.07);padding:28px;backdrop-filter:blur(12px)}.comparison-card h3{color:var(--cream)}.comparison-card ul{padding-left:1.1rem;color:#D4CDC4}.comparison-card li{margin:.55rem 0}.comparison-card .tag{border-color:#77675a;color:#F2A17B}.fine-print{font-size:.82rem;color:#b6ada3;margin-top:22px}.faq summary{list-style:none;display:flex;justify-content:space-between;gap:20px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:'+';font-size:1.25rem;color:var(--clay);font-weight:700}.faq details[open] summary:after{content:'−'}.faq details p{line-height:1.75}.insurance-note{border-left:3px solid var(--clay);padding:16px 20px;background:#fff9f4;color:var(--muted);margin-top:28px}
-@media(max-width:850px){.service-row{grid-template-columns:1fr;gap:22px}.service-row:nth-child(even) .service-copy{order:0}.comparison-grid{grid-template-columns:1fr}}
-</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Explore residential roofing services in Olathe, KS: Class 4 shingle replacements, standing-seam metal roofs, leak repairs, hail claim support and 21-point inspections.">
+    <meta name="keywords"
+        content="roofing services Olathe KS, Class 4 impact shingles Olathe, standing seam metal roofing Johnson County, hail damage roof claim help Olathe KS, roof leak repair Olathe">
+    <meta name="theme-color" content="#FAF8F5">
+    <title>Residential Roofing Services in Olathe, KS | Replacement, Repair &amp; Hail Claims — Silverlink</title>
+    <link rel="canonical" href="https://silverlinkroofing.example/services.html">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .service-intro {
+            max-width: 850px
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 48px;
+            align-items: center;
+            padding: 48px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .service-row:nth-child(even) .service-copy {
+            order: 2
+        }
+
+        .service-row .visual {
+            aspect-ratio: 4/3
+        }
+
+        .service-copy ul {
+            padding-left: 1.2rem;
+            color: var(--muted)
+        }
+
+        .service-copy li {
+            padding: .25rem 0
+        }
+
+        .comparison {
+            background: var(--ink);
+            color: var(--cream)
+        }
+
+        .comparison .eyebrow {
+            color: #F2A17B
+        }
+
+        .comparison .muted {
+            color: #D4CDC4
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: #51483f;
+            border: 1px solid #51483f;
+            margin-top: 34px
+        }
+
+        .comparison-card {
+            background: rgba(255, 255, 255, .07);
+            padding: 28px;
+            backdrop-filter: blur(12px)
+        }
+
+        .comparison-card h3 {
+            color: var(--cream)
+        }
+
+        .comparison-card ul {
+            padding-left: 1.1rem;
+            color: #D4CDC4
+        }
+
+        .comparison-card li {
+            margin: .55rem 0
+        }
+
+        .comparison-card .tag {
+            border-color: #77675a;
+            color: #F2A17B
+        }
+
+        .fine-print {
+            font-size: .82rem;
+            color: #b6ada3;
+            margin-top: 22px
+        }
+
+        .faq summary {
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px
+        }
+
+        .faq summary::-webkit-details-marker {
+            display: none
+        }
+
+        .faq summary:after {
+            content: '+';
+            font-size: 1.25rem;
+            color: var(--clay);
+            font-weight: 700
+        }
+
+        .faq details[open] summary:after {
+            content: '−'
+        }
+
+        .faq details p {
+            line-height: 1.75
+        }
+
+        .insurance-note {
+            border-left: 3px solid var(--clay);
+            padding: 16px 20px;
+            background: #fff9f4;
+            color: var(--muted);
+            margin-top: 28px
+        }
+
+        @media(max-width:850px) {
+            .service-row {
+                grid-template-columns: 1fr;
+                gap: 22px
+            }
+
+            .service-row:nth-child(even) .service-copy {
+                order: 0
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr
+            }
+        }
+    </style>
 </head>
+
 <body>
-<div id="shared-navbar"></div>
-<main>
-<section class="page-head"><div class="container service-intro">
-<span class="eyebrow">Residential roofing services · Olathe &amp; Johnson County, KS</span>
-<h1>Engineered Roof Systems Built for Kansas Weather Extremes.</h1>
-<p class="lead">From rapid single-shingle wind repairs to complete Class 4 impact-resistant roof replacements, every project in this concept starts with a documented 21-point photo audit. We explain the options in plain English, show the condition of decking and flashing, and outline the proposed workmanship coverage in writing.</p>
-<div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call Our Olathe Crew Now</a><a class="btn btn-dark" href="contact.html">Schedule a 21-Point Inspection</a></div>
-<p class="disclaimer" style="margin-top:18px">Portfolio demonstration only. The business, phone number, service promises, inspection process and warranty described here are fictional and have not been verified.</p>
-</div></section>
+    <div id="shared-navbar"></div>
+    <main>
+        <section class="page-head">
+            <div class="container service-intro">
+                <span class="eyebrow">Residential roofing services · Olathe &amp; Johnson County, KS</span>
+                <h1>Engineered Roof Systems Built for Kansas Weather Extremes.</h1>
+                <p class="lead">From rapid single-shingle wind repairs to complete Class 4 impact-resistant roof
+                    replacements, every project in this concept starts with a documented 21-point photo audit. We
+                    explain the options in plain English, show the condition of decking and flashing, and outline the
+                    proposed workmanship coverage in writing.</p>
+                <div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call Our Olathe Crew Now</a><a
+                        class="btn btn-dark" href="contact.html">Schedule a 21-Point Inspection</a></div>
+                <p class="disclaimer" style="margin-top:18px">Portfolio demonstration only. The business, phone number,
+                    service promises, inspection process and warranty described here are fictional and have not been
+                    verified.</p>
+            </div>
+        </section>
 
-<section class="section-tight" aria-labelledby="services-heading"><div class="container">
-<div class="section-head"><span class="eyebrow">Four core residential services</span><h2 id="services-heading">Four Ways to Protect Your Roof.</h2><p class="muted">The service descriptions below are written as a proposed contractor offering for this website concept.</p></div>
-<article class="service-row"><div class="service-copy"><span class="number">01 / COMPLETE SYSTEM REPLACEMENT</span><h2>Tear-Off, Decking Restoration &amp; Storm-Rated Installation.</h2>
-<p class="muted">When a roof reaches the end of its service life or suffers widespread storm damage, repeated patching may only postpone a larger repair. A full replacement concept begins with removing existing roofing to expose the sheathing, checking for soft or damaged decking, and addressing the roof system before new materials are installed.</p>
-<ul><li>Full tear-off and inspection of exposed wood decking</li><li>Architectural asphalt shingles, including qualifying UL 2218 Class 4 options, or 24-gauge standing-seam steel</li><li>Synthetic underlayment and specified ice-and-water protection at vulnerable transitions</li><li>New drip edge, pipe flashings and balanced intake/ridge ventilation as specified</li><li>Final site clean-up and magnetic nail sweep</li></ul>
-<div class="tag">Typical project scope · 1–3 days, subject to conditions</div></div>
-<div class="visual" role="img" aria-label="Placeholder for a roof replacement tear-off and synthetic underlayment installation in Olathe, Kansas">SERVICE IMAGE PLACEHOLDER<small>4:3 · Roof tear-off, decking review and underlayment installation</small></div></article>
+        <section class="section-tight" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">Four core residential services</span>
+                    <h2 id="services-heading">Four Ways to Protect Your Roof.</h2>
+                    <p class="muted">The service descriptions below are written as a proposed contractor offering for
+                        this website concept.</p>
+                </div>
+                <article class="service-row">
+                    <div class="service-copy"><span class="number">01 / COMPLETE SYSTEM REPLACEMENT</span>
+                        <h2>Tear-Off, Decking Restoration &amp; Storm-Rated Installation.</h2>
+                        <p class="muted">When a roof reaches the end of its service life or suffers widespread storm
+                            damage, repeated patching may only postpone a larger repair. A full replacement concept
+                            begins with removing existing roofing to expose the sheathing, checking for soft or damaged
+                            decking, and addressing the roof system before new materials are installed.</p>
+                        <ul>
+                            <li>Full tear-off and inspection of exposed wood decking</li>
+                            <li>Architectural asphalt shingles, including qualifying UL 2218 Class 4 options, or
+                                24-gauge standing-seam steel</li>
+                            <li>Synthetic underlayment and specified ice-and-water protection at vulnerable transitions
+                            </li>
+                            <li>New drip edge, pipe flashings and balanced intake/ridge ventilation as specified</li>
+                            <li>Final site clean-up and magnetic nail sweep</li>
+                        </ul>
+                        <div class="tag">Typical project scope · 1–3 days, subject to conditions</div>
+                    </div>
+                    <div class="visual" role="img"
+                        aria-label="Placeholder for a roof replacement tear-off and synthetic underlayment installation in Olathe, Kansas">
+                        SERVICE IMAGE PLACEHOLDER<small>4:3 · Roof tear-off, decking review and underlayment
+                            installation</small></div>
+                </article>
 
-<article class="service-row"><div class="service-copy"><span class="number">02 / HAIL &amp; WIND RESTORATION</span><h2>Documented Storm Damage Before the Next Step.</h2>
-<p class="muted">Hail and wind can affect shingles, soft-metal components and roof accessories in different ways. The proposed inspection process documents observed conditions across roof slopes and related exterior surfaces, then separates possible storm damage from ordinary wear so a homeowner can make a more informed decision.</p>
-<ul><li>Post-storm roof and exterior condition review</li><li>Timestamped photographs and marked examples of observed impact areas</li><li>Written notes distinguishing observed damage from maintenance concerns</li><li>Optional attendance during an insurer’s inspection, where permitted</li><li>Review of relevant code-related items for the project scope</li></ul>
-<div class="insurance-note"><strong>Insurance note:</strong> The contractor does not determine coverage or promise claim approval. The insurer makes coverage decisions under the policy; homeowners should review questions and deadlines directly with their insurer.</div></div>
-<div class="visual" role="img" aria-label="Placeholder for an inspector documenting possible hail impact on architectural shingles">SERVICE IMAGE PLACEHOLDER<small>4:3 · Inspector documenting possible hail impact on shingles</small></div></article>
+                <article class="service-row">
+                    <div class="service-copy"><span class="number">02 / HAIL &amp; WIND RESTORATION</span>
+                        <h2>Documented Storm Damage Before the Next Step.</h2>
+                        <p class="muted">Hail and wind can affect shingles, soft-metal components and roof accessories
+                            in different ways. The proposed inspection process documents observed conditions across roof
+                            slopes and related exterior surfaces, then separates possible storm damage from ordinary
+                            wear so a homeowner can make a more informed decision.</p>
+                        <ul>
+                            <li>Post-storm roof and exterior condition review</li>
+                            <li>Timestamped photographs and marked examples of observed impact areas</li>
+                            <li>Written notes distinguishing observed damage from maintenance concerns</li>
+                            <li>Optional attendance during an insurer’s inspection, where permitted</li>
+                            <li>Review of relevant code-related items for the project scope</li>
+                        </ul>
+                        <div class="insurance-note"><strong>Insurance note:</strong> The contractor does not determine
+                            coverage or promise claim approval. The insurer makes coverage decisions under the policy;
+                            homeowners should review questions and deadlines directly with their insurer.</div>
+                    </div>
+                    <div class="visual" role="img"
+                        aria-label="Placeholder for an inspector documenting possible hail impact on architectural shingles">
+                        SERVICE IMAGE PLACEHOLDER<small>4:3 · Inspector documenting possible hail impact on
+                            shingles</small></div>
+                </article>
 
-<article class="service-row"><div class="service-copy"><span class="number">03 / HONEST, TARGETED REPAIRS</span><h2>Find the Leak. Fix the Failure Point.</h2>
-<p class="muted">A roof with useful service life remaining may need a targeted repair rather than full replacement. Common problem areas include cracked pipe boots, lifted chimney step-flashing, valley transitions, ridge caps and skylight perimeters. The proposed repair approach is to identify the likely entry point, explain the repair scope and use compatible materials where available.</p>
-<ul><li>Chimney step-flashing, counter-flashing and appropriate seal repairs</li><li>Replacement of deteriorated plumbing vent boots</li><li>Wind-lifted shingles, ridge caps and roof-edge details</li><li>Skylight perimeter and valley leak investigation</li><li>Color-matched shingles where a suitable match is available</li></ul>
-<div class="tag">Repair first when the roof condition supports it</div></div>
-<div class="visual" role="img" aria-label="Placeholder for custom chimney flashing and a targeted shingle repair">SERVICE IMAGE PLACEHOLDER<small>4:3 · Chimney flashing detail and color-matched shingle repair</small></div></article>
+                <article class="service-row">
+                    <div class="service-copy"><span class="number">03 / HONEST, TARGETED REPAIRS</span>
+                        <h2>Find the Leak. Fix the Failure Point.</h2>
+                        <p class="muted">A roof with useful service life remaining may need a targeted repair rather
+                            than full replacement. Common problem areas include cracked pipe boots, lifted chimney
+                            step-flashing, valley transitions, ridge caps and skylight perimeters. The proposed repair
+                            approach is to identify the likely entry point, explain the repair scope and use compatible
+                            materials where available.</p>
+                        <ul>
+                            <li>Chimney step-flashing, counter-flashing and appropriate seal repairs</li>
+                            <li>Replacement of deteriorated plumbing vent boots</li>
+                            <li>Wind-lifted shingles, ridge caps and roof-edge details</li>
+                            <li>Skylight perimeter and valley leak investigation</li>
+                            <li>Color-matched shingles where a suitable match is available</li>
+                        </ul>
+                        <div class="tag">Repair first when the roof condition supports it</div>
+                    </div>
+                    <div class="visual" role="img"
+                        aria-label="Placeholder for custom chimney flashing and a targeted shingle repair">SERVICE IMAGE
+                        PLACEHOLDER<small>4:3 · Chimney flashing detail and color-matched shingle repair</small></div>
+                </article>
 
-<article class="service-row"><div class="service-copy"><span class="number">04 / DIAGNOSTIC ROOF AUDITS</span><h2>21-Point Roof &amp; Real Estate Pre-Purchase Inspections.</h2>
-<p class="muted">For homeowners, buyers and sellers, a structured roof inspection can provide a clearer picture of visible roof condition. This concept’s 21-point report covers shingles, flashing, valleys, drainage and accessible attic conditions, with photographs and prioritized observations intended to support next-step planning.</p>
-<ul><li>Exterior review of shingles, penetrations, flashing, valleys and gutters</li><li>Accessible attic ventilation and visible moisture-condition review</li><li>Photo-backed findings and maintenance priorities</li><li>Estimated remaining service-life range where the inspection supports one</li><li>Concise report format suitable for a homeowner or real-estate discussion</li></ul>
-<div class="tag">Illustrative same-day report workflow</div></div>
-<div class="visual" role="img" aria-label="Placeholder for a digital 21-point roof inspection report and attic ventilation check">SERVICE IMAGE PLACEHOLDER<small>4:3 · Digital roof inspection report and attic review</small></div></article>
-</div></section>
+                <article class="service-row">
+                    <div class="service-copy"><span class="number">04 / DIAGNOSTIC ROOF AUDITS</span>
+                        <h2>21-Point Roof &amp; Real Estate Pre-Purchase Inspections.</h2>
+                        <p class="muted">For homeowners, buyers and sellers, a structured roof inspection can provide a
+                            clearer picture of visible roof condition. This concept’s 21-point report covers shingles,
+                            flashing, valleys, drainage and accessible attic conditions, with photographs and
+                            prioritized observations intended to support next-step planning.</p>
+                        <ul>
+                            <li>Exterior review of shingles, penetrations, flashing, valleys and gutters</li>
+                            <li>Accessible attic ventilation and visible moisture-condition review</li>
+                            <li>Photo-backed findings and maintenance priorities</li>
+                            <li>Estimated remaining service-life range where the inspection supports one</li>
+                            <li>Concise report format suitable for a homeowner or real-estate discussion</li>
+                        </ul>
+                        <div class="tag">Illustrative same-day report workflow</div>
+                    </div>
+                    <div class="visual" role="img"
+                        aria-label="Placeholder for a digital 21-point roof inspection report and attic ventilation check">
+                        SERVICE IMAGE PLACEHOLDER<small>4:3 · Digital roof inspection report and attic review</small>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-<section class="section comparison" aria-labelledby="materials-heading"><div class="container">
-<span class="eyebrow">Choose the right system</span><h2 id="materials-heading">Comparing Residential Roofing Systems.</h2>
-<p class="muted" style="max-width:720px">Every home and project has different priorities. This overview compares three common system categories; actual product specifications, ratings, warranties and suitability must be confirmed for the selected product and installation.</p>
-<div class="comparison-grid">
-<article class="comparison-card"><span class="tag">01 · Value-focused</span><h3 style="margin-top:18px">Architectural Asphalt Shingles</h3><p class="muted">A familiar option for many residential roof replacements, with a broad range of colors and product specifications.</p><ul><li><strong>Best for:</strong> Practical replacements and a wide choice of styles</li><li><strong>Wind:</strong> Product-specific ratings; installation pattern matters</li><li><strong>Impact:</strong> Standard products vary; some are UL 2218 Class 3</li><li><strong>Warranty:</strong> Manufacturer terms vary; any proposed 25-year workmanship term must be explicitly offered in a signed written agreement</li></ul></article>
-<article class="comparison-card"><span class="tag">02 · Impact-rated option</span><h3 style="margin-top:18px">UL 2218 Class 4 Shingles</h3><p class="muted">Impact-rated asphalt shingles designed and tested to meet the applicable Class 4 classification.</p><ul><li><strong>Best for:</strong> Owners prioritizing added impact resistance</li><li><strong>Wind:</strong> Rating depends on the exact product and fastening specification</li><li><strong>Impact:</strong> Highest classification in the UL 2218 test scale</li><li><strong>Insurance:</strong> Any discount depends on the insurer, policy and qualifying product</li></ul></article>
-<article class="comparison-card"><span class="tag">03 · Long-life system</span><h3 style="margin-top:18px">Standing-Seam Metal</h3><p class="muted">A metal roofing system with concealed fasteners and a clean linear profile, available in different panel and finish specifications.</p><ul><li><strong>Best for:</strong> Long-term upgrades and selected architectural styles</li><li><strong>Service life:</strong> Depends on substrate, coating, exposure and maintenance</li><li><strong>Wind &amp; weather:</strong> Performance depends on tested assembly and installation</li><li><strong>Energy:</strong> Reflective finishes may reduce solar heat gain</li></ul></article>
-</div>
-<p class="fine-print">Technical and financial claims in this portfolio concept are illustrative, not product certifications or guarantees. Confirm current manufacturer data sheets, applicable local code, insurer requirements and written warranty terms before making a purchasing decision.</p>
-</div></section>
+        <section class="section comparison" aria-labelledby="materials-heading">
+            <div class="container">
+                <span class="eyebrow">Choose the right system</span>
+                <h2 id="materials-heading">Comparing Residential Roofing Systems.</h2>
+                <p class="muted" style="max-width:720px">Every home and project has different priorities. This overview
+                    compares three common system categories; actual product specifications, ratings, warranties and
+                    suitability must be confirmed for the selected product and installation.</p>
+                <div class="comparison-grid">
+                    <article class="comparison-card"><span class="tag">01 · Value-focused</span>
+                        <h3 style="margin-top:18px">Architectural Asphalt Shingles</h3>
+                        <p class="muted">A familiar option for many residential roof replacements, with a broad range of
+                            colors and product specifications.</p>
+                        <ul>
+                            <li><strong>Best for:</strong> Practical replacements and a wide choice of styles</li>
+                            <li><strong>Wind:</strong> Product-specific ratings; installation pattern matters</li>
+                            <li><strong>Impact:</strong> Standard products vary; some are UL 2218 Class 3</li>
+                            <li><strong>Warranty:</strong> Manufacturer terms vary; any proposed 25-year workmanship
+                                term must be explicitly offered in a signed written agreement</li>
+                        </ul>
+                    </article>
+                    <article class="comparison-card"><span class="tag">02 · Impact-rated option</span>
+                        <h3 style="margin-top:18px">UL 2218 Class 4 Shingles</h3>
+                        <p class="muted">Impact-rated asphalt shingles designed and tested to meet the applicable Class
+                            4 classification.</p>
+                        <ul>
+                            <li><strong>Best for:</strong> Owners prioritizing added impact resistance</li>
+                            <li><strong>Wind:</strong> Rating depends on the exact product and fastening specification
+                            </li>
+                            <li><strong>Impact:</strong> Highest classification in the UL 2218 test scale</li>
+                            <li><strong>Insurance:</strong> Any discount depends on the insurer, policy and qualifying
+                                product</li>
+                        </ul>
+                    </article>
+                    <article class="comparison-card"><span class="tag">03 · Long-life system</span>
+                        <h3 style="margin-top:18px">Standing-Seam Metal</h3>
+                        <p class="muted">A metal roofing system with concealed fasteners and a clean linear profile,
+                            available in different panel and finish specifications.</p>
+                        <ul>
+                            <li><strong>Best for:</strong> Long-term upgrades and selected architectural styles</li>
+                            <li><strong>Service life:</strong> Depends on substrate, coating, exposure and maintenance
+                            </li>
+                            <li><strong>Wind &amp; weather:</strong> Performance depends on tested assembly and
+                                installation</li>
+                            <li><strong>Energy:</strong> Reflective finishes may reduce solar heat gain</li>
+                        </ul>
+                    </article>
+                </div>
+                <p class="fine-print">Technical and financial claims in this portfolio concept are illustrative, not
+                    product certifications or guarantees. Confirm current manufacturer data sheets, applicable local
+                    code, insurer requirements and written warranty terms before making a purchasing decision.</p>
+            </div>
+        </section>
 
-<section class="section" style="background:#F1EDE7" aria-labelledby="faq-heading"><div class="container faq">
-<span class="eyebrow">Frequently asked questions</span><h2 id="faq-heading">Straight Answers About Repairs, Replacements &amp; Insurance.</h2>
-<details><summary>How do I know if my roof needs a repair or a full replacement?</summary><p>Roof age, the spread of visible damage and the condition of the underlying system all matter. An isolated issue—such as a failed pipe boot or a small area of wind-damaged shingles—may be suitable for repair. Widespread damage, recurring leaks or significant deterioration may point toward replacement. A qualified on-site inspection is needed to assess the specific roof.</p></details>
-<details><summary>Should I call my insurance company or a roofer first after a hailstorm?</summary><p>You can contact your insurer to understand your policy and reporting deadlines. A qualified roofing professional may also document visible roof conditions, but cannot decide whether a claim is covered. Before filing, ask your insurer how claims are handled and whether an inspection or estimate is appropriate for your situation.</p></details>
-<details><summary>How long does a residential roof replacement take in Olathe?</summary><p>Timing depends on roof size, pitch, complexity, weather, material availability and the amount of decking or flashing work required. Some straightforward shingle projects may be completed in a day; larger or more complex systems can take longer. A project schedule should be confirmed after an on-site assessment.</p></details>
-<details><summary>How do you protect landscaping, patios and driveways during tear-off?</summary><p>A careful work plan can include protective tarps over landscaping and outdoor equipment, designated debris collection areas, driveway protection where needed, and repeated magnetic sweeps. The exact measures should be agreed before work begins and adjusted to the property.</p></details>
-<details><summary>Can Class 4 impact-resistant shingles lower my insurance bill?</summary><p>Some insurers may offer a premium credit for qualifying impact-resistant roofing, but discounts are not universal and can vary by insurer, policy, location and product documentation. Confirm eligibility and potential savings directly with your insurance agent before choosing materials.</p></details>
-<details><summary>What should a workmanship warranty cover?</summary><p>A proposed 25-year workmanship warranty is only an example in this concept, not a real offer. Any actual workmanship warranty should clearly state its duration, covered installation defects, exclusions, claim process and who is responsible for repairs. Manufacturer warranties generally address specified product defects and are separate from contractor workmanship coverage. Review the actual written documents before signing a contract.</p></details>
-</div></section>
+        <section class="section" style="background:#F1EDE7" aria-labelledby="faq-heading">
+            <div class="container faq">
+                <span class="eyebrow">Frequently asked questions</span>
+                <h2 id="faq-heading">Straight Answers About Repairs, Replacements &amp; Insurance.</h2>
+                <details>
+                    <summary>How do I know if my roof needs a repair or a full replacement?</summary>
+                    <p>Roof age, the spread of visible damage and the condition of the underlying system all matter. An
+                        isolated issue—such as a failed pipe boot or a small area of wind-damaged shingles—may be
+                        suitable for repair. Widespread damage, recurring leaks or significant deterioration may point
+                        toward replacement. A qualified on-site inspection is needed to assess the specific roof.</p>
+                </details>
+                <details>
+                    <summary>Should I call my insurance company or a roofer first after a hailstorm?</summary>
+                    <p>You can contact your insurer to understand your policy and reporting deadlines. A qualified
+                        roofing professional may also document visible roof conditions, but cannot decide whether a
+                        claim is covered. Before filing, ask your insurer how claims are handled and whether an
+                        inspection or estimate is appropriate for your situation.</p>
+                </details>
+                <details>
+                    <summary>How long does a residential roof replacement take in Olathe?</summary>
+                    <p>Timing depends on roof size, pitch, complexity, weather, material availability and the amount of
+                        decking or flashing work required. Some straightforward shingle projects may be completed in a
+                        day; larger or more complex systems can take longer. A project schedule should be confirmed
+                        after an on-site assessment.</p>
+                </details>
+                <details>
+                    <summary>How do you protect landscaping, patios and driveways during tear-off?</summary>
+                    <p>A careful work plan can include protective tarps over landscaping and outdoor equipment,
+                        designated debris collection areas, driveway protection where needed, and repeated magnetic
+                        sweeps. The exact measures should be agreed before work begins and adjusted to the property.</p>
+                </details>
+                <details>
+                    <summary>Can Class 4 impact-resistant shingles lower my insurance bill?</summary>
+                    <p>Some insurers may offer a premium credit for qualifying impact-resistant roofing, but discounts
+                        are not universal and can vary by insurer, policy, location and product documentation. Confirm
+                        eligibility and potential savings directly with your insurance agent before choosing materials.
+                    </p>
+                </details>
+                <details>
+                    <summary>What should a workmanship warranty cover?</summary>
+                    <p>A proposed 25-year workmanship warranty is only an example in this concept, not a real offer. Any
+                        actual workmanship warranty should clearly state its duration, covered installation defects,
+                        exclusions, claim process and who is responsible for repairs. Manufacturer warranties generally
+                        address specified product defects and are separate from contractor workmanship coverage. Review
+                        the actual written documents before signing a contract.</p>
+                </details>
+            </div>
+        </section>
 
-<section class="section"><div class="container"><div class="cta"><div><span class="eyebrow" style="color:#F2A17B">Zero-pressure roof diagnostics</span><h2>Not Sure Whether You Need a Repair or a Full Replacement?</h2><p>Request a photo-documented inspection concept and get a clearer view of possible next steps.</p></div><div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call for Immediate Scheduling</a><a class="btn btn-outline" href="contact.html">Request Inspection Online</a></div></div></div></section>
-</main>
-<div id="shared-footer"></div>
-<script src="js/main.js" defer></script>
-</body></html>
+        <section class="section">
+            <div class="container">
+                <div class="cta">
+                    <div><span class="eyebrow" style="color:#F2A17B">Zero-pressure roof diagnostics</span>
+                        <h2>Not Sure Whether You Need a Repair or a Full Replacement?</h2>
+                        <p>Request a photo-documented inspection concept and get a clearer view of possible next steps.
+                        </p>
+                    </div>
+                    <div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call for Immediate
+                            Scheduling</a><a class="btn btn-outline" href="contact.html">Request Inspection Online</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="shared-footer"></div>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>

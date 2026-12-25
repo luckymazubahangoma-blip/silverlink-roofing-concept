@@ -1,76 +1,518 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Silverlink Roofing Co. concept: residential roof repair, replacement, storm restoration and emergency leak response in Olathe and Johnson County, Kansas.">
-<meta name="keywords" content="roofing contractor Olathe KS, Olathe roof repair, hail damage roof inspection, emergency roof tarping Johnson County KS">
-<meta name="theme-color" content="#FAF8F5">
-<title>Silverlink Roofing Co. | Roofing &amp; Storm Restoration Concept — Olathe, KS</title>
-<link rel="stylesheet" href="css/style.css">
-<style>
-/* Homepage-only styles */
-.home-hero{position:relative;isolation:isolate;display:grid;min-height:82vh;align-items:center;overflow:hidden;background:var(--espresso);color:var(--cream);text-align:center}
-.home-hero:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(115deg,rgba(28,25,23,.93),rgba(28,25,23,.68) 54%,rgba(28,25,23,.84))}
-.home-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 42%,rgba(194,65,12,.16),transparent 55%),linear-gradient(135deg,transparent 40%,rgba(255,255,255,.035) 40.2%,transparent 40.6%);pointer-events:none}
-.hero-placeholder-label{position:absolute;inset:0;z-index:-3;display:grid;place-items:center;color:rgba(250,248,245,.14);font-size:clamp(1rem,3vw,2rem);font-weight:900;letter-spacing:.22em;text-transform:uppercase}
-.hero-content{width:min(100%,980px);margin:0 auto;padding:100px 0 112px}
-.home-hero .eyebrow{color:#F2A17B}.home-hero h1{max-width:950px;margin:22px auto;font-size:clamp(3rem,7.3vw,7rem);line-height:.98}.home-hero .lead{max-width:760px;margin:0 auto;color:#E1DAD2}.home-hero .actions{justify-content:center}.home-hero .concept-line{margin:24px auto 0;color:#C8BFB5;font-size:.76rem}
-.trust-wrap{position:relative;z-index:2;margin-top:-36px}.trust-strip{display:grid;grid-template-columns:repeat(4,1fr);overflow:hidden;border-radius:3px}.trust-item{padding:24px 20px;text-align:center;border-right:1px solid rgba(28,25,23,.12)}.trust-item:last-child{border-right:0}.trust-item strong{display:block;font-size:1.05rem;letter-spacing:-.02em}.trust-item span{display:block;margin-top:5px;color:var(--muted);font-size:.72rem}
-.service-intro{max-width:650px}.service-rows{border-top:1px solid var(--line)}.service-row{display:grid;grid-template-columns:64px 1fr auto;gap:20px;align-items:center;padding:23px 0;border-bottom:1px solid var(--line)}.service-row h3{margin:0 0 6px}.service-row p{max-width:600px;margin:0;color:var(--muted);font-size:.9rem}.service-arrow{font-size:1.3rem;color:var(--terracotta)}
-.process-section{background:var(--espresso);color:var(--cream)}.process-section .eyebrow{color:#F2A17B}.process-section .lead{color:#D4CDC4}.process-section .step h3{color:var(--cream)}
-.featured-projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.featured-project .visual{aspect-ratio:4/3}.featured-project h3{margin:18px 0 8px}.featured-project p{color:var(--muted);font-size:.9rem}.reviews-area{background:var(--soft)}.review-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:stretch}.review-quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px}.review-card{padding:24px;border-radius:3px}.review-card p{font-family:var(--serif);font-size:1.04rem;line-height:1.65}.review-card strong{font-size:.76rem}.area-card{padding:28px;border-left:1px solid var(--line)}.area-card ul{padding-left:18px;color:var(--muted)}.home-cta{background:var(--terracotta);color:white}.home-cta .eyebrow{color:#FFE1D1}.home-cta .lead{color:#FCE8DE}
-@media(max-width:900px){.trust-strip{grid-template-columns:repeat(2,1fr)}.trust-item:nth-child(2){border-right:0}.trust-item:nth-child(-n+2){border-bottom:1px solid rgba(28,25,23,.12)}.featured-projects{grid-template-columns:1fr 1fr}.review-grid{grid-template-columns:1fr}.area-card{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}}
-@media(max-width:620px){.home-hero{min-height:78vh}.hero-content{padding:76px 0 90px}.home-hero h1{font-size:clamp(2.7rem,13vw,4.5rem)}.trust-strip{grid-template-columns:1fr 1fr}.trust-item{padding:17px 10px}.service-row{grid-template-columns:36px 1fr}.service-arrow{display:none}.featured-projects,.review-quotes{grid-template-columns:1fr}.review-card{padding:20px}.trust-wrap{margin-top:-22px}}
-</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Silverlink Roofing Co. concept: residential roof repair, replacement, storm restoration and emergency leak response in Olathe and Johnson County, Kansas.">
+    <meta name="keywords"
+        content="roofing contractor Olathe KS, Olathe roof repair, hail damage roof inspection, emergency roof tarping Johnson County KS">
+    <meta name="theme-color" content="#FAF8F5">
+    <title>Silverlink Roofing Co. | Roofing &amp; Storm Restoration Concept — Olathe, KS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Homepage-only styles */
+        .home-hero {
+            position: relative;
+            isolation: isolate;
+            display: grid;
+            min-height: 82vh;
+            align-items: center;
+            overflow: hidden;
+            background: var(--espresso);
+            color: var(--cream);
+            text-align: center
+        }
+
+        .home-hero:before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+            background: linear-gradient(115deg, rgba(28, 25, 23, .93), rgba(28, 25, 23, .68) 54%, rgba(28, 25, 23, .84))
+        }
+
+        .home-hero:after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: radial-gradient(ellipse at 50% 42%, rgba(194, 65, 12, .16), transparent 55%), linear-gradient(135deg, transparent 40%, rgba(255, 255, 255, .035) 40.2%, transparent 40.6%);
+            pointer-events: none
+        }
+
+        .hero-placeholder-label {
+            position: absolute;
+            inset: 0;
+            z-index: -3;
+            display: grid;
+            place-items: center;
+            color: rgba(250, 248, 245, .14);
+            font-size: clamp(1rem, 3vw, 2rem);
+            font-weight: 900;
+            letter-spacing: .22em;
+            text-transform: uppercase
+        }
+
+        .hero-content {
+            width: min(100%, 980px);
+            margin: 0 auto;
+            padding: 100px 0 112px
+        }
+
+        .home-hero .eyebrow {
+            color: #F2A17B
+        }
+
+        .home-hero h1 {
+            max-width: 950px;
+            margin: 22px auto;
+            font-size: clamp(3rem, 7.3vw, 7rem);
+            line-height: .98
+        }
+
+        .home-hero .lead {
+            max-width: 760px;
+            margin: 0 auto;
+            color: #E1DAD2
+        }
+
+        .home-hero .actions {
+            justify-content: center
+        }
+
+        .home-hero .concept-line {
+            margin: 24px auto 0;
+            color: #C8BFB5;
+            font-size: .76rem
+        }
+
+        .trust-wrap {
+            position: relative;
+            z-index: 2;
+            margin-top: -36px
+        }
+
+        .trust-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            overflow: hidden;
+            border-radius: 3px
+        }
+
+        .trust-item {
+            padding: 24px 20px;
+            text-align: center;
+            border-right: 1px solid rgba(28, 25, 23, .12)
+        }
+
+        .trust-item:last-child {
+            border-right: 0
+        }
+
+        .trust-item strong {
+            display: block;
+            font-size: 1.05rem;
+            letter-spacing: -.02em
+        }
+
+        .trust-item span {
+            display: block;
+            margin-top: 5px;
+            color: var(--muted);
+            font-size: .72rem
+        }
+
+        .service-intro {
+            max-width: 650px
+        }
+
+        .service-rows {
+            border-top: 1px solid var(--line)
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 64px 1fr auto;
+            gap: 20px;
+            align-items: center;
+            padding: 23px 0;
+            border-bottom: 1px solid var(--line)
+        }
+
+        .service-row h3 {
+            margin: 0 0 6px
+        }
+
+        .service-row p {
+            max-width: 600px;
+            margin: 0;
+            color: var(--muted);
+            font-size: .9rem
+        }
+
+        .service-arrow {
+            font-size: 1.3rem;
+            color: var(--terracotta)
+        }
+
+        .process-section {
+            background: var(--espresso);
+            color: var(--cream)
+        }
+
+        .process-section .eyebrow {
+            color: #F2A17B
+        }
+
+        .process-section .lead {
+            color: #D4CDC4
+        }
+
+        .process-section .step h3 {
+            color: var(--cream)
+        }
+
+        .featured-projects {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px
+        }
+
+        .featured-project .visual {
+            aspect-ratio: 4/3
+        }
+
+        .featured-project h3 {
+            margin: 18px 0 8px
+        }
+
+        .featured-project p {
+            color: var(--muted);
+            font-size: .9rem
+        }
+
+        .reviews-area {
+            background: var(--soft)
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 22px;
+            align-items: stretch
+        }
+
+        .review-quotes {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px
+        }
+
+        .review-card {
+            padding: 24px;
+            border-radius: 3px
+        }
+
+        .review-card p {
+            font-family: var(--serif);
+            font-size: 1.04rem;
+            line-height: 1.65
+        }
+
+        .review-card strong {
+            font-size: .76rem
+        }
+
+        .area-card {
+            padding: 28px;
+            border-left: 1px solid var(--line)
+        }
+
+        .area-card ul {
+            padding-left: 18px;
+            color: var(--muted)
+        }
+
+        .home-cta {
+            background: var(--terracotta);
+            color: white
+        }
+
+        .home-cta .eyebrow {
+            color: #FFE1D1
+        }
+
+        .home-cta .lead {
+            color: #FCE8DE
+        }
+
+        @media(max-width:900px) {
+            .trust-strip {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .trust-item:nth-child(2) {
+                border-right: 0
+            }
+
+            .trust-item:nth-child(-n+2) {
+                border-bottom: 1px solid rgba(28, 25, 23, .12)
+            }
+
+            .featured-projects {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .review-grid {
+                grid-template-columns: 1fr
+            }
+
+            .area-card {
+                border-left: 0;
+                border-top: 1px solid var(--line);
+                padding: 24px 0 0
+            }
+        }
+
+        @media(max-width:620px) {
+            .home-hero {
+                min-height: 78vh
+            }
+
+            .hero-content {
+                padding: 76px 0 90px
+            }
+
+            .home-hero h1 {
+                font-size: clamp(2.7rem, 13vw, 4.5rem)
+            }
+
+            .trust-strip {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .trust-item {
+                padding: 17px 10px
+            }
+
+            .service-row {
+                grid-template-columns: 36px 1fr
+            }
+
+            .service-arrow {
+                display: none
+            }
+
+            .featured-projects,
+            .review-quotes {
+                grid-template-columns: 1fr
+            }
+
+            .review-card {
+                padding: 20px
+            }
+
+            .trust-wrap {
+                margin-top: -22px
+            }
+        }
+    </style>
 </head>
+
 <body>
-<div id="shared-navbar"></div>
-<main>
-<section class="home-hero" aria-labelledby="home-title">
-<div class="hero-placeholder-label" aria-hidden="true">Full-bleed roofing photography placeholder · no external image</div>
-<div class="container hero-content">
-<span class="eyebrow">Residential roofing · Olathe, Kansas · portfolio concept</span>
-<h1 id="home-title">A Stronger Roof. A More Certain Tomorrow.</h1>
-<p class="lead">A considered roofing experience for Kansas homes—from roof replacement and targeted repairs to storm-damage assessment and temporary leak protection. Clear information, documented options and thoughtful workmanship are the foundation of this concept.</p>
-<div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call Now · Concept Number</a><a class="btn btn-outline-light" href="contact.html">Request an Inspection</a></div>
-<p class="concept-line">Family-owned · Licensed · Bonded · Insured — sample positioning only. Every business identity and credential claim must be independently verified before publication.</p>
-</div></section>
-<div class="trust-wrap"><div class="container"><div class="trust-strip glass-panel">
-<div class="trust-item"><strong>4.9★ Sample Rating</strong><span>Illustrative rating · not verified</span></div><div class="trust-item"><strong>24/7 Emergency</strong><span>Proposed service · not operational</span></div><div class="trust-item"><strong>25-Year Warranty</strong><span>Example term · not offered or verified</span></div><div class="trust-item"><strong>UL 2218 Class 4</strong><span>Impact-rated product category</span></div>
-</div></div></div>
-<section class="section"><div class="container split">
-<div class="service-intro"><span class="eyebrow">Roofing, without the guesswork</span><h2>Start With What Your Roof Actually Needs.</h2><p class="lead">A roof replacement should not be the default answer to every leak or storm concern. This concept presents four clear service paths, each beginning with a careful look at the roof, the visible symptoms and the homeowner’s priorities.</p><a class="text-link" href="services.html">Explore all services and materials →</a></div>
-<div class="service-rows">
-<article class="service-row"><span class="number">01</span><div><h3>Roof Replacement</h3><p>Compare architectural shingles and standing-seam metal, with a clear scope for tear-off, deck review, installation and clean-up.</p></div><a class="service-arrow" href="services.html" aria-label="Explore roof replacement">↗</a></article>
-<article class="service-row"><span class="number">02</span><div><h3>Storm &amp; Hail Restoration</h3><p>Understand visible wind and hail conditions through documented observations and a practical next-step summary.</p></div><a class="service-arrow" href="services.html" aria-label="Explore storm restoration">↗</a></article>
-<article class="service-row"><span class="number">03</span><div><h3>Precision Roof Repairs</h3><p>Explore common leak points around pipe boots, valleys, skylights and chimney flashing before considering larger work.</p></div><a class="service-arrow" href="services.html" aria-label="Explore roof repairs">↗</a></article>
-<article class="service-row"><span class="number">04</span><div><h3>Emergency Leak Protection</h3><p>Learn about safe temporary weather protection and the steps that may follow a storm-related roof opening.</p></div><a class="service-arrow" href="emergency.html" aria-label="Explore emergency response">↗</a></article>
-</div></div></section>
-<section class="section process-section"><div class="container">
-<div class="section-head"><span class="eyebrow">A straightforward process</span><h2>Four Steps. Clear Expectations.</h2><p class="lead">The proposed homeowner journey is designed to replace uncertainty with useful information—from the first inspection conversation through the final project handoff.</p></div>
-<div class="steps">
-<article class="step"><span class="number">01</span><h3>Listen &amp; Inspect</h3><p>Understand the concern, review accessible roof areas and document visible conditions with photographs where safe and appropriate.</p></article>
-<article class="step"><span class="number">02</span><h3>Explain the Options</h3><p>Discuss whether maintenance, a targeted repair or replacement may be suitable, with a written scope and transparent pricing.</p></article>
-<article class="step"><span class="number">03</span><h3>Plan &amp; Protect</h3><p>Agree on materials, schedule and property-protection measures before any work begins.</p></article>
-<article class="step"><span class="number">04</span><h3>Complete &amp; Review</h3><p>Review the finished scope, site clean-up and relevant product documents or written warranty terms.</p></article>
-</div></div></section>
-<section class="section"><div class="container">
-<div class="section-head"><span class="eyebrow">Featured work · sample portfolio</span><h2>Project Stories From Around Johnson County.</h2><p class="lead">These fictional project concepts demonstrate how a portfolio can explain the challenge, proposed material and work scope without implying verified customer results.</p></div>
-<div class="featured-projects">
-<article class="featured-project"><div class="visual" role="img" aria-label="Placeholder for a Cedar Creek architectural shingle roof replacement photograph">PROJECT IMAGE PLACEHOLDER<small>16:10 · Cedar Creek, Olathe</small></div><span class="tag">ROOF REPLACEMENT</span><h3>Hail-Damaged Roof · Cedar Creek</h3><p>An illustrative replacement scope using impact-resistant architectural shingles, with flashing and ventilation details reviewed as part of the project plan.</p></article>
-<article class="featured-project"><div class="visual" role="img" aria-label="Placeholder for a chimney flashing repair photograph in Overland Park">PROJECT IMAGE PLACEHOLDER<small>16:10 · Overland Park</small></div><span class="tag">PRECISION REPAIR</span><h3>Chimney &amp; Valley Repair</h3><p>A sample leak investigation showing how deteriorated flashing and affected valley materials might be documented and addressed.</p></article>
-<article class="featured-project"><div class="visual" role="img" aria-label="Placeholder for a standing-seam metal roof photograph in Lenexa">PROJECT IMAGE PLACEHOLDER<small>16:10 · Lenexa</small></div><span class="tag">METAL ROOFING</span><h3>Standing-Seam Steel Upgrade</h3><p>A conceptual metal-roof specification with concealed fasteners and underlayment selected for the approved roofing system.</p></article>
-</div><p style="margin-top:28px"><a class="text-link" href="projects.html">View the project showcase →</a></p>
-</div></section>
-<section class="section reviews-area"><div class="container">
-<div class="section-head"><span class="eyebrow">Homeowner voices · sample content</span><h2>Thoughtful Work Should Leave People Better Informed.</h2><p class="lead">The review cards below are fictional design placeholders, not testimonials from real customers.</p></div>
-<div class="review-grid"><div class="review-quotes">
-<article class="review-card glass-panel"><p>“The photo-led explanation made it easier to understand what needed attention and what could wait.”</p><strong>— Sample homeowner · Olathe, KS</strong></article>
-<article class="review-card glass-panel"><p>“We appreciated seeing repair options explained clearly instead of feeling pushed toward a full replacement.”</p><strong>— Sample homeowner · Overland Park, KS</strong></article>
-</div><aside class="area-card glass-panel"><span class="eyebrow">Proposed service area</span><h3>Johnson County &amp; Nearby Communities</h3><ul><li>Olathe</li><li>Overland Park</li><li>Lenexa</li><li>Gardner</li><li>Shawnee</li><li>Spring Hill &amp; De Soto</li></ul><p class="disclaimer">Coverage is illustrative and must be confirmed by an actual contractor.</p></aside></div>
-<p class="disclaimer" style="margin-top:20px">All reviews, rating figures, project histories, credentials, response commitments, warranties and service-area claims on this concept site are fictional or unverified. Replace with authorized, accurate information before any real launch.</p>
-</div></section>
-<section class="section home-cta"><div class="container"><span class="eyebrow">Storm-ready planning · concept call to action</span><h2>Know What Your Roof Needs Next.</h2><p class="lead">Whether you are comparing materials, reviewing a leak or planning after a storm, start with clear information and a practical next step.</p><div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call Concept Number</a><a class="btn btn-outline-light" href="contact.html">Contact the Concept Team</a></div><p class="disclaimer" style="color:#F6D6C7;margin-top:22px">This is a fictional website demonstration. No roofing service, inspection or emergency dispatch is available.</p></div></section>
-</main>
-<div id="shared-footer"></div><script src="js/main.js" defer></script>
-</body></html>
+    <div id="shared-navbar"></div>
+    <main>
+        <section class="home-hero" aria-labelledby="home-title">
+            <div class="hero-placeholder-label" aria-hidden="true">Full-bleed roofing photography placeholder · no
+                external image</div>
+            <div class="container hero-content">
+                <span class="eyebrow">Residential roofing · Olathe, Kansas · portfolio concept</span>
+                <h1 id="home-title">A Stronger Roof. A More Certain Tomorrow.</h1>
+                <p class="lead">A considered roofing experience for Kansas homes—from roof replacement and targeted
+                    repairs to storm-damage assessment and temporary leak protection. Clear information, documented
+                    options and thoughtful workmanship are the foundation of this concept.</p>
+                <div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call Now · Concept Number</a><a
+                        class="btn btn-outline-light" href="contact.html">Request an Inspection</a></div>
+                <p class="concept-line">Family-owned · Licensed · Bonded · Insured — sample positioning only. Every
+                    business identity and credential claim must be independently verified before publication.</p>
+            </div>
+        </section>
+        <div class="trust-wrap">
+            <div class="container">
+                <div class="trust-strip glass-panel">
+                    <div class="trust-item"><strong>4.9★ Sample Rating</strong><span>Illustrative rating · not
+                            verified</span></div>
+                    <div class="trust-item"><strong>24/7 Emergency</strong><span>Proposed service · not
+                            operational</span></div>
+                    <div class="trust-item"><strong>25-Year Warranty</strong><span>Example term · not offered or
+                            verified</span></div>
+                    <div class="trust-item"><strong>UL 2218 Class 4</strong><span>Impact-rated product category</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <section class="section">
+            <div class="container split">
+                <div class="service-intro"><span class="eyebrow">Roofing, without the guesswork</span>
+                    <h2>Start With What Your Roof Actually Needs.</h2>
+                    <p class="lead">A roof replacement should not be the default answer to every leak or storm concern.
+                        This concept presents four clear service paths, each beginning with a careful look at the roof,
+                        the visible symptoms and the homeowner’s priorities.</p><a class="text-link"
+                        href="services.html">Explore all services and materials →</a>
+                </div>
+                <div class="service-rows">
+                    <article class="service-row"><span class="number">01</span>
+                        <div>
+                            <h3>Roof Replacement</h3>
+                            <p>Compare architectural shingles and standing-seam metal, with a clear scope for tear-off,
+                                deck review, installation and clean-up.</p>
+                        </div><a class="service-arrow" href="services.html" aria-label="Explore roof replacement">↗</a>
+                    </article>
+                    <article class="service-row"><span class="number">02</span>
+                        <div>
+                            <h3>Storm &amp; Hail Restoration</h3>
+                            <p>Understand visible wind and hail conditions through documented observations and a
+                                practical next-step summary.</p>
+                        </div><a class="service-arrow" href="services.html" aria-label="Explore storm restoration">↗</a>
+                    </article>
+                    <article class="service-row"><span class="number">03</span>
+                        <div>
+                            <h3>Precision Roof Repairs</h3>
+                            <p>Explore common leak points around pipe boots, valleys, skylights and chimney flashing
+                                before considering larger work.</p>
+                        </div><a class="service-arrow" href="services.html" aria-label="Explore roof repairs">↗</a>
+                    </article>
+                    <article class="service-row"><span class="number">04</span>
+                        <div>
+                            <h3>Emergency Leak Protection</h3>
+                            <p>Learn about safe temporary weather protection and the steps that may follow a
+                                storm-related roof opening.</p>
+                        </div><a class="service-arrow" href="emergency.html"
+                            aria-label="Explore emergency response">↗</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section process-section">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">A straightforward process</span>
+                    <h2>Four Steps. Clear Expectations.</h2>
+                    <p class="lead">The proposed homeowner journey is designed to replace uncertainty with useful
+                        information—from the first inspection conversation through the final project handoff.</p>
+                </div>
+                <div class="steps">
+                    <article class="step"><span class="number">01</span>
+                        <h3>Listen &amp; Inspect</h3>
+                        <p>Understand the concern, review accessible roof areas and document visible conditions with
+                            photographs where safe and appropriate.</p>
+                    </article>
+                    <article class="step"><span class="number">02</span>
+                        <h3>Explain the Options</h3>
+                        <p>Discuss whether maintenance, a targeted repair or replacement may be suitable, with a written
+                            scope and transparent pricing.</p>
+                    </article>
+                    <article class="step"><span class="number">03</span>
+                        <h3>Plan &amp; Protect</h3>
+                        <p>Agree on materials, schedule and property-protection measures before any work begins.</p>
+                    </article>
+                    <article class="step"><span class="number">04</span>
+                        <h3>Complete &amp; Review</h3>
+                        <p>Review the finished scope, site clean-up and relevant product documents or written warranty
+                            terms.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">Featured work · sample portfolio</span>
+                    <h2>Project Stories From Around Johnson County.</h2>
+                    <p class="lead">These fictional project concepts demonstrate how a portfolio can explain the
+                        challenge, proposed material and work scope without implying verified customer results.</p>
+                </div>
+                <div class="featured-projects">
+                    <article class="featured-project">
+                        <div class="visual" role="img"
+                            aria-label="Placeholder for a Cedar Creek architectural shingle roof replacement photograph">
+                            PROJECT IMAGE PLACEHOLDER<small>16:10 · Cedar Creek, Olathe</small></div><span
+                            class="tag">ROOF REPLACEMENT</span>
+                        <h3>Hail-Damaged Roof · Cedar Creek</h3>
+                        <p>An illustrative replacement scope using impact-resistant architectural shingles, with
+                            flashing and ventilation details reviewed as part of the project plan.</p>
+                    </article>
+                    <article class="featured-project">
+                        <div class="visual" role="img"
+                            aria-label="Placeholder for a chimney flashing repair photograph in Overland Park">PROJECT
+                            IMAGE PLACEHOLDER<small>16:10 · Overland Park</small></div><span class="tag">PRECISION
+                            REPAIR</span>
+                        <h3>Chimney &amp; Valley Repair</h3>
+                        <p>A sample leak investigation showing how deteriorated flashing and affected valley materials
+                            might be documented and addressed.</p>
+                    </article>
+                    <article class="featured-project">
+                        <div class="visual" role="img"
+                            aria-label="Placeholder for a standing-seam metal roof photograph in Lenexa">PROJECT IMAGE
+                            PLACEHOLDER<small>16:10 · Lenexa</small></div><span class="tag">METAL ROOFING</span>
+                        <h3>Standing-Seam Steel Upgrade</h3>
+                        <p>A conceptual metal-roof specification with concealed fasteners and underlayment selected for
+                            the approved roofing system.</p>
+                    </article>
+                </div>
+                <p style="margin-top:28px"><a class="text-link" href="projects.html">View the project showcase →</a></p>
+            </div>
+        </section>
+        <section class="section reviews-area">
+            <div class="container">
+                <div class="section-head"><span class="eyebrow">Homeowner voices · sample content</span>
+                    <h2>Thoughtful Work Should Leave People Better Informed.</h2>
+                    <p class="lead">The review cards below are fictional design placeholders, not testimonials from real
+                        customers.</p>
+                </div>
+                <div class="review-grid">
+                    <div class="review-quotes">
+                        <article class="review-card glass-panel">
+                            <p>“The photo-led explanation made it easier to understand what needed attention and what
+                                could wait.”</p><strong>— Sample homeowner · Olathe, KS</strong>
+                        </article>
+                        <article class="review-card glass-panel">
+                            <p>“We appreciated seeing repair options explained clearly instead of feeling pushed toward
+                                a full replacement.”</p><strong>— Sample homeowner · Overland Park, KS</strong>
+                        </article>
+                    </div>
+                    <aside class="area-card glass-panel"><span class="eyebrow">Proposed service area</span>
+                        <h3>Johnson County &amp; Nearby Communities</h3>
+                        <ul>
+                            <li>Olathe</li>
+                            <li>Overland Park</li>
+                            <li>Lenexa</li>
+                            <li>Gardner</li>
+                            <li>Shawnee</li>
+                            <li>Spring Hill &amp; De Soto</li>
+                        </ul>
+                        <p class="disclaimer">Coverage is illustrative and must be confirmed by an actual contractor.
+                        </p>
+                    </aside>
+                </div>
+                <p class="disclaimer" style="margin-top:20px">All reviews, rating figures, project histories,
+                    credentials, response commitments, warranties and service-area claims on this concept site are
+                    fictional or unverified. Replace with authorized, accurate information before any real launch.</p>
+            </div>
+        </section>
+        <section class="section home-cta">
+            <div class="container"><span class="eyebrow">Storm-ready planning · concept call to action</span>
+                <h2>Know What Your Roof Needs Next.</h2>
+                <p class="lead">Whether you are comparing materials, reviewing a leak or planning after a storm, start
+                    with clear information and a practical next step.</p>
+                <div class="actions"><a class="btn btn-red" href="tel:+19135550142">Call Concept Number</a><a
+                        class="btn btn-outline-light" href="contact.html">Contact the Concept Team</a></div>
+                <p class="disclaimer" style="color:#F6D6C7;margin-top:22px">This is a fictional website demonstration.
+                    No roofing service, inspection or emergency dispatch is available.</p>
+            </div>
+        </section>
+    </main>
+    <div id="shared-footer"></div>
+    <script src="js/main.js" defer></script>
+</body>
+
+</html>
