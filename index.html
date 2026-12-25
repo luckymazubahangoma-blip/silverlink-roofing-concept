@@ -317,6 +317,81 @@
                 margin-top: -22px
             }
         }
+    
+        /* Mobile service-area card spacing and stronger section contrast */
+        .reviews-area {
+            background: linear-gradient(135deg, #eee4d9 0%, #f7eee7 52%, #ead9cb 100%);
+        }
+        .reviews-area .section-head h2 {
+            color: #211b17;
+        }
+        .review-card {
+            background: #fffdfa;
+            border: 1px solid #e5d6c9;
+            box-shadow: 0 12px 28px rgba(44, 31, 22, .07);
+        }
+        .review-card p {
+            color: #352820;
+        }
+        .review-card strong {
+            display: block;
+            color: #7c2d12;
+            line-height: 1.5;
+        }
+        .area-card {
+            padding: 30px;
+            border: 1px solid #e4c6b2;
+            border-left: 5px solid var(--terracotta);
+            border-radius: 14px;
+            background: linear-gradient(145deg, #fffaf5 0%, #f9e9dd 100%);
+            box-shadow: 0 14px 32px rgba(91, 48, 25, .08);
+        }
+        .area-card h3 {
+            margin: 12px 0 20px;
+            max-width: 460px;
+            line-height: 1.12;
+        }
+        .area-card ul {
+            margin: 0 0 22px;
+            padding-left: 22px;
+            color: #55483f;
+            line-height: 1.75;
+        }
+        .area-card li {
+            padding-left: 2px;
+            margin: 3px 0;
+        }
+        .area-card .disclaimer {
+            margin: 0;
+            color: #756357;
+            line-height: 1.6;
+        }
+        .reviews-area > .container > .disclaimer {
+            color: #62564e;
+            line-height: 1.7;
+        }
+        @media(max-width:900px) {
+            .area-card {
+                padding: 26px;
+                border-left: 5px solid var(--terracotta);
+                border-top: 1px solid #e4c6b2;
+            }
+        }
+        @media(max-width:620px) {
+            .area-card {
+                padding: 23px 20px;
+            }
+            .area-card h3 {
+                margin: 10px 0 16px;
+                font-size: 1.45rem;
+            }
+            .area-card ul {
+                margin-bottom: 18px;
+            }
+            .review-card {
+                padding: 22px;
+            }
+        }
     </style>
 </head>
 
