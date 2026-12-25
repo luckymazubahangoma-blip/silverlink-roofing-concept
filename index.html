@@ -19,9 +19,20 @@
             min-height: 82vh;
             align-items: center;
             overflow: hidden;
-            background: var(--espresso) url("assets/images/pexels-shotbyrain-4334097.jpg") center 48% / cover no-repeat;
+            background: var(--espresso);
             color: var(--cream);
             text-align: center
+        }
+
+        .hero-background-image {
+            position: absolute;
+            inset: 0;
+            z-index: -3;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 48%;
         }
 
         .home-hero:before {
@@ -29,7 +40,7 @@
             position: absolute;
             inset: 0;
             z-index: -2;
-            background: linear-gradient(115deg, rgba(28, 25, 23, .93), rgba(28, 25, 23, .68) 54%, rgba(28, 25, 23, .84))
+            background: linear-gradient(115deg, rgba(28, 25, 23, .78), rgba(28, 25, 23, .42) 54%, rgba(28, 25, 23, .68))
         }
 
         .home-hero:after {
@@ -399,8 +410,7 @@
     <div id="shared-navbar"></div>
     <main>
         <section class="home-hero" aria-labelledby="home-title">
-            <div class="hero-placeholder-label" aria-hidden="true">Full-bleed roofing photography placeholder · no
-                external image</div>
+            <img class="hero-background-image" src="assets/images/pexels-shotbyrain-4334097.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
             <div class="container hero-content">
                 <span class="eyebrow">Residential roofing · Olathe, Kansas · portfolio concept</span>
                 <h1 id="home-title">A Stronger Roof. A More Certain Tomorrow.</h1>
