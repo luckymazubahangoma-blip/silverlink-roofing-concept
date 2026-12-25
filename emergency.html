@@ -181,6 +181,147 @@
                 min-height: 230px
             }
         }
+    
+        /* Readability and visual hierarchy refinements */
+        .emergency-hero {
+            background: linear-gradient(135deg, #1c1917 0%, #29211d 58%, #472719 100%);
+        }
+        .emergency-hero h1,
+        .emergency-hero .lead,
+        .emergency-hero .concept-note {
+            text-shadow: none;
+        }
+        .emergency-hero .lead {
+            color: #f0e9e2;
+        }
+        .emergency-hero .concept-note {
+            color: #e2d4c8;
+            max-width: 680px;
+            line-height: 1.65;
+        }
+        .emergency-hero .visual {
+            background: linear-gradient(145deg, #493126, #26201d);
+            border: 1px solid #80604d;
+            border-radius: 18px;
+            color: #fff1e7;
+            box-shadow: 0 24px 55px rgba(0,0,0,.24);
+        }
+        .emergency-hero .visual small {
+            color: #f0cbb6;
+            line-height: 1.5;
+        }
+        .safety-grid {
+            gap: 18px;
+            align-items: stretch;
+        }
+        .safety-step {
+            padding: 25px 22px;
+            border: 1px solid #e5d6c9;
+            border-top: 4px solid var(--clay);
+            border-radius: 14px;
+            background: #fffdfb;
+            box-shadow: 0 12px 30px rgba(44, 31, 22, .06);
+        }
+        .safety-step .number {
+            display: inline-grid;
+            place-items: center;
+            width: 46px;
+            height: 46px;
+            margin-bottom: 18px;
+            border-radius: 50%;
+            background: #f8e4d8;
+            color: #9a3412;
+            font-weight: 900;
+        }
+        .safety-step h3 {
+            color: #211b17;
+            line-height: 1.18;
+        }
+        .safety-step p {
+            color: #51483f;
+            line-height: 1.72;
+        }
+        .safety-warning {
+            border-left-width: 5px;
+            border-radius: 8px;
+            background: #fff0ed;
+            color: #76251f;
+            line-height: 1.65;
+        }
+        .response-section {
+            background: linear-gradient(135deg, #201b18 0%, #30231d 100%);
+        }
+        .response-section h2,
+        .response-section h3 {
+            color: #fffaf5;
+        }
+        .response-section > .container > p,
+        .response-section .muted {
+            color: #e6dcd3 !important;
+            line-height: 1.75;
+        }
+        .response-grid {
+            gap: 20px;
+        }
+        .response-card {
+            background: #3a2c25;
+            border: 1px solid #70513f;
+            border-top: 4px solid #d97745;
+            border-radius: 16px;
+            box-shadow: 0 18px 38px rgba(0,0,0,.18);
+        }
+        .response-card p,
+        .response-card li {
+            color: #f0e7df;
+            line-height: 1.72;
+        }
+        .response-card strong {
+            color: #fff;
+        }
+        .response-card .fine-print {
+            color: #f3c8ad;
+            line-height: 1.65;
+        }
+        .dispatch-banner {
+            background: linear-gradient(120deg, #a9360c 0%, #c2410c 55%, #df5a20 100%);
+            border-radius: 18px;
+            box-shadow: 0 22px 50px rgba(124, 45, 18, .2);
+        }
+        .dispatch-banner h2 {
+            color: #fff;
+            line-height: 1.08;
+        }
+        .dispatch-banner p {
+            color: #fff3ec;
+            line-height: 1.75;
+        }
+        .dispatch-banner .concept-note {
+            color: #ffe0d1 !important;
+        }
+        @media(max-width:850px) {
+            .safety-step {
+                padding: 22px;
+            }
+            .response-card {
+                padding: 24px;
+            }
+            .dispatch-banner {
+                padding: 28px 24px;
+            }
+        }
+        @media(max-width:600px) {
+            .emergency-hero h1 {
+                font-size: clamp(2.45rem, 11vw, 3.5rem);
+            }
+            .emergency-hero .actions .btn,
+            .dispatch-banner .actions .btn {
+                width: 100%;
+                text-align: center;
+            }
+            .dispatch-banner {
+                padding: 25px 20px;
+            }
+        }
     </style>
 </head>
 
