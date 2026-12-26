@@ -53,17 +53,6 @@ textarea:focus-visible {
   width: min(var(--max), calc(100% - 56px));
   margin-inline: auto;
 }
-.concept-ribbon {
-  position: relative;
-  z-index: 32;
-  background: #f5e9e1;
-  color: #7c2d12;
-  text-align: center;
-  padding: 7px 16px;
-  font-size: 0.68rem;
-  font-weight: 850;
-  letter-spacing: 0.13em;
-}
 .site-header {
   position: sticky;
   top: 0;
@@ -683,9 +672,6 @@ h3 {
   }
   .nav-links {
     top: 72px;
-  }
-  .concept-ribbon {
-    font-size: 0.59rem;
   }
   .hero {
     padding: 56px 0;
